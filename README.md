@@ -1,0 +1,2 @@
+# zozo
+loja de brainrots
